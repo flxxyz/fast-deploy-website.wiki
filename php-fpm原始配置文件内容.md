@@ -1,3 +1,4 @@
+```
 ;;;;;;;;;;;;;;;;;;;;;
 ; FPM Configuration ;
 ;;;;;;;;;;;;;;;;;;;;;
@@ -533,3 +534,4 @@ ping.path = /fpm-ping
 ;php_admin_value[error_log] = /var/log/php7/$pool.error.log
 php_admin_flag[log_errors] = on
 php_admin_value[memory_limit] = 8M
+```
